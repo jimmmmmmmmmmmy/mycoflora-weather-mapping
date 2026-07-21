@@ -1,0 +1,58 @@
+cff-version: 1.2.0
+message: "If you use this package, cite the associated manuscript, the underlying source publications and weather providers, and this repository."
+title: "Mycoflora Weather Mapping: Public Reproducibility Package"
+version: "1.0.0-submission"
+date-released: "2026-07-20"
+repository-code: "https://github.com/jimmmmmmmmmmmy/mycoflora-weather-mapping"
+authors:
+  - given-names: "James"
+    family-names: "Liu"
+  - given-names: "Louis K."
+    family-names: "Prom"
+  - given-names: "I."
+    family-names: "Baek"
+  - given-names: "M. S."
+    family-names: "Kim"
+  - given-names: "S."
+    family-names: "Park"
+  - given-names: "L. W."
+    family-names: "Meinhardt"
+  - given-names: "T."
+    family-names: "Isakeit"
+  - given-names: "C."
+    family-names: "Magill"
+  - given-names: "Ezekiel"
+    family-names: "Ahn"
+abstract: "Sanitized structured data and executable validation code for a retrospective analysis of sorghum seed mycoflora recovery and broad site-year weather conditions."
+keywords:
+  - sorghum
+  - seed mycoflora
+  - weather
+  - plant pathology
+  - reproducibility
+  - exploratory analysis
+license: "NOASSERTION"
+preferred-citation:
+  type: article
+  title: "Weather-associated fungal recovery patterns in a georeferenced sorghum seed mycoflora archive"
+  authors:
+    - given-names: "James"
+      family-names: "Liu"
+    - given-names: "Louis K."
+      family-names: "Prom"
+    - given-names: "I."
+      family-names: "Baek"
+    - given-names: "M. S."
+      family-names: "Kim"
+    - given-names: "S."
+      family-names: "Park"
+    - given-names: "L. W."
+      family-names: "Meinhardt"
+    - given-names: "T."
+      family-names: "Isakeit"
+    - given-names: "C."
+      family-names: "Magill"
+    - given-names: "Ezekiel"
+      family-names: "Ahn"
+  journal: "Plant Disease"
+  notes: "Manuscript submitted; update this record with the article and archive DOI when assigned."

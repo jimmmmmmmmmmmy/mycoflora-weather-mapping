@@ -1,0 +1,5 @@
+name: mycoflora-public-validation
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11.5

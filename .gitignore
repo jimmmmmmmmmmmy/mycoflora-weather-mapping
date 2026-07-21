@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+verification/local_validation.json
+verification/fresh_sandbox_validation.json

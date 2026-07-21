@@ -1,0 +1,159 @@
+{
+  "data_s_files": 16,
+  "files": [
+    {
+      "bytes": 126,
+      "path": ".gitignore",
+      "sha256": "49ec9c53520a50c2fcb197bdd56aa9427c123275204ebe583bb7e9c454b3fb26"
+    },
+    {
+      "bytes": 1906,
+      "path": "CITATION.cff",
+      "sha256": "cb95a89662b98ca2a40f0bc1b774577a5235cd62b532da98ef1b9f9c46c19a9f"
+    },
+    {
+      "bytes": 895,
+      "path": "LICENSE.md",
+      "sha256": "df767fd7c8c5cc0f6979866be8d7e1af9c8959467b0ec3c5e475691135cda8b3"
+    },
+    {
+      "bytes": 832,
+      "path": "NOTICE.md",
+      "sha256": "9e84cd975cb99682f85285b0b32e57b39e54878b65f246cb1f9f7d38ff7409a2"
+    },
+    {
+      "bytes": 1176,
+      "path": "PUBLIC_RELEASE_SCOPE.md",
+      "sha256": "0ffda90fb7eca9c5affa46fc4af26cba17c871642c8a67c03152b60d1cdef33b"
+    },
+    {
+      "bytes": 3291,
+      "path": "README.md",
+      "sha256": "c9f14ac62c400f5c71c9f5f61891444895dc4c9439933d9e4acc0b037464d709"
+    },
+    {
+      "bytes": 25464127,
+      "path": "data/Data_S10_leave_one_site_year_sensitivity.csv",
+      "sha256": "aea2b7961ccbad74a2dd1b26fe8db4e323d9bb8aee6ac001fea824bcedcf89b3"
+    },
+    {
+      "bytes": 39804,
+      "path": "data/Data_S11_site_year_averaged_association_sensitivity.csv",
+      "sha256": "db679de0fc868a717431de0a2743056e9076f37d7587bf65edb20ee07af1ef29"
+    },
+    {
+      "bytes": 6485543,
+      "path": "data/Data_S12_leave_one_source_block_sensitivity.csv",
+      "sha256": "b9e7bf76c596befe8770110f95cdef7be909261532bf8c658da1c269915d1375"
+    },
+    {
+      "bytes": 3232485,
+      "path": "data/Data_S13_leave_one_source_paper_sensitivity.csv",
+      "sha256": "6406f2e906cc10b15b662237dbde3a9873527fc912277c945fcd77daeff3e3b5"
+    },
+    {
+      "bytes": 266232,
+      "path": "data/Data_S14_prom_2004_excluded_association_sensitivity.csv",
+      "sha256": "39c1c060a056812faba19d960bed5e467f02be76777a8c39878f2cfab574496e"
+    },
+    {
+      "bytes": 82832,
+      "path": "data/Data_S15_site_year_level_association_sensitivity.csv",
+      "sha256": "393cc70418fbfca01746fd6e5ee78a94fb1d0c7827c800575bae82e9ac8d0508"
+    },
+    {
+      "bytes": 289464,
+      "path": "data/Data_S16_prom_2004_control_arm_association_sensitivity.csv",
+      "sha256": "d0f4384aee9ed93a9c9cdd17265b1dfc4aaa44b95d74304254a1b0f7171050fa"
+    },
+    {
+      "bytes": 56494,
+      "path": "data/Data_S1_analysis_units.csv",
+      "sha256": "5ba1e597a1ec9ff6e14e2ea330a56ba90cd54ee18cc8908539c790f47dd40489"
+    },
+    {
+      "bytes": 59949,
+      "path": "data/Data_S2_weather_features_site_year.csv",
+      "sha256": "547d79b3b0fe3113db8bc38dfc3e1c6f01cfebd0d3242626503c5d056005ee1d"
+    },
+    {
+      "bytes": 2034191,
+      "path": "data/Data_S3_weather_association_results.csv",
+      "sha256": "11b71878c93e6447e28fadfd68d5db43f0541bbc594823447fd8548b030cd728"
+    },
+    {
+      "bytes": 8907,
+      "path": "data/Data_S4_predictor_redundancy_matrix.csv",
+      "sha256": "68b3289822d8fa8da2cc5af8576ea06e1e744a6faa1fd657b48bc7e4b98bcccc"
+    },
+    {
+      "bytes": 10139,
+      "path": "data/Data_S5_predictor_redundancy_clusters.csv",
+      "sha256": "6bb2404f339cc0c1631c65e4547d611307e753a86e9eecacc4793b2473d0f7f8"
+    },
+    {
+      "bytes": 30536293,
+      "path": "data/Data_S6_leave_one_analysis_unit_sensitivity.csv",
+      "sha256": "df9c232c46f44d16b74c214f935ff38c59b0f98f25a791f53a65362f3c9adba9"
+    },
+    {
+      "bytes": 15126,
+      "path": "data/Data_S7_weather_association_source_robustness.csv",
+      "sha256": "f0ed042832654c7dfef6f3963f3efb756d292ef48b473be3903c5e0627e9c68f"
+    },
+    {
+      "bytes": 8032,
+      "path": "data/Data_S8_source_date_support_audit.csv",
+      "sha256": "fd823d1d7c1946d2b474cc8c4c06008b673edd8754cb4efdb9a2f85d22750f91"
+    },
+    {
+      "bytes": 1304693,
+      "path": "data/Data_S9_analysis_cohort_long.csv",
+      "sha256": "8d5757cbcffd082afbddfce6ef3e6622cf10b94b7e5e368a10d2cbb4f65613c4"
+    },
+    {
+      "bytes": 34320,
+      "path": "docs/DATA_DICTIONARY.md",
+      "sha256": "000a79a35c414a762f60c827e08be76944c32664f0e81ec218a23efc6a24f320"
+    },
+    {
+      "bytes": 6564,
+      "path": "docs/DATA_S_DICTIONARY.md",
+      "sha256": "c0c812c27ecfdbd470f5b0f034ab2a2ee0aa471b70e7c815dbb2fac7d366c731"
+    },
+    {
+      "bytes": 4612,
+      "path": "docs/DATA_S_README.md",
+      "sha256": "895175ce560e116768cefd8e31cb46b04844187121dad766b0fd18e12470e294"
+    },
+    {
+      "bytes": 92,
+      "path": "environment.yml",
+      "sha256": "fa97faf008095bc78ff57e40a99a7c97e48b58e3fbfae268e21401c337440a80"
+    },
+    {
+      "bytes": 15711,
+      "path": "scripts/public_release_validate.py",
+      "sha256": "0019cbe26911a9ce543eb94b44810016d69b8786126d72dc930247a472444486"
+    },
+    {
+      "bytes": 681,
+      "path": "tests/test_public_release.py",
+      "sha256": "f041361f865b271bb8406114f0752603dd32de3c7523da4f847612e5268ae007"
+    },
+    {
+      "bytes": 678,
+      "path": "verification/build_scope.json",
+      "sha256": "37731f71f3cfe846722024f092c652cd081f6e171927b5bc70228af0174bfe23"
+    },
+    {
+      "bytes": 1171,
+      "path": "verification/fresh_validation.json",
+      "sha256": "d212548315ddfe2ec0c55a44904680d83cf8f9f3f2d2c0d85d7557ce9f6e4a32"
+    }
+  ],
+  "package": "mycoflora-weather-mapping public reproducibility package",
+  "release_date": "2026-07-20",
+  "schema_version": 1,
+  "scope": "sanitized public-input validation"
+}

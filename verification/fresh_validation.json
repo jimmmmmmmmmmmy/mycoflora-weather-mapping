@@ -1,0 +1,38 @@
+{
+  "data_s_files": 16,
+  "public_mode_boundary": "Primary Spearman statistics, permutation p values, BH q values, selection flags, and release summaries were independently recomputed from supplied structured Data S inputs. Raw-workbook ingestion, source-paper extraction, and source-PDF redistribution are outside this public-input mode.",
+  "row_counts": {
+    "analysis_units": 37,
+    "primary_results": 350,
+    "prom_2004_excluded": 80,
+    "site_year_level": 80,
+    "sterile_water_control_arm": 80,
+    "weather_features": 114
+  },
+  "schema_version": 1,
+  "scope": "sanitized_public_input_validation",
+  "selected_effect_counts": {
+    "primary": 23,
+    "prom_2004_excluded": 20,
+    "prom_2004_excluded_overlap": {
+      "lost": 5,
+      "new": 2,
+      "retained": 18
+    },
+    "site_year_level": 21
+  },
+  "site_year_q_crossings": [
+    {
+      "climate_window_type": "growing_season",
+      "feature": "temp_mean_c",
+      "response_group": "ALT",
+      "weather_source": "NASA_POWER"
+    },
+    {
+      "climate_window_type": "growing_season",
+      "feature": "temp_mean_c",
+      "response_group": "CL",
+      "weather_source": "NASA_POWER"
+    }
+  ]
+}

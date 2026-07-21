@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "package": "mycoflora-weather-mapping public reproducibility package",
+  "release_date": "2026-07-20",
+  "public_input_mode": true,
+  "full_private_workflow_reproducible_from_package": false,
+  "included_data_files": "Supplementary Data S1-S16",
+  "included_code": "standard-library release validator and contract test",
+  "excluded_materials": [
+    "restricted raw workbook",
+    "source-paper files",
+    "manual source-table transcriptions",
+    "private correspondence",
+    "raw weather-provider caches",
+    "manuscript and APS production artifacts"
+  ],
+  "validation_target": "manuscript-level numerical record and selection-set summaries"
+}
